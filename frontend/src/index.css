@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --irctc-blue: #1a4c8b;
+  --irctc-orange: #f57c00;
+  --irctc-light-blue: #e8f0fe;
+  --irctc-dark: #0d2b5e;
+  --irctc-green: #2e7d32;
+  --irctc-red: #c62828;
+  --irctc-yellow: #f9a825;
+}
+
+body {
+  font-family: 'Roboto', 'Inter', system-ui, sans-serif;
+  background-color: #f0f2f5;
+  color: #212121;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a4c8b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0d2b5e;
+}

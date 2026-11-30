@@ -1,0 +1,12 @@
+"""
+Trains App - App Configuration
+"""
+
+from django.apps import AppConfig
+
+
+class TrainsConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'trains'
+    verbose_name = 'Trains & Schedules'
+

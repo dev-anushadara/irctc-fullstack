@@ -1,0 +1,29 @@
+# =============================================
+# IRCTC Railway Reservation - Backend Dependencies
+# =============================================
+
+# Django Core
+Django==5.0.6
+
+# Django REST Framework - for building REST APIs
+djangorestframework==3.15.2
+
+# JWT Authentication
+djangorestframework-simplejwt==5.3.1
+
+# CORS Headers - allows React frontend to talk to Django
+django-cors-headers==4.4.0
+
+# MySQL Database Driver (pure Python - no C compiler needed)
+PyMySQL==1.1.1
+
+# Environment variable management - reads .env file
+python-decouple==3.8
+
+# Pillow - for image handling (profile pictures, etc.)
+Pillow==10.4.0
+
+# Production WSGI server & static file serving
+gunicorn==22.0.0
+whitenoise==6.7.0
+
